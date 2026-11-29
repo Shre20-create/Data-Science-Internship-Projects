@@ -1,0 +1,60 @@
+# Real-World Dataset Analysis Project
+
+## Project Overview
+
+This project performs end-to-end exploratory data analysis on the UCI Online Retail dataset.
+
+The objective is to understand historical retail transactions, identify sales trends, analyze product performance, and generate meaningful business insights.
+
+## Dataset Information
+
+Source: UCI Machine Learning Repository.
+
+Important columns:
+- InvoiceNo
+- StockCode
+- Description
+- Quantity
+- InvoiceDate
+- UnitPrice
+- CustomerID
+- Country
+
+## Technologies
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
+
+## Project Workflow
+
+1. Dataset collection.
+2. Data understanding.
+3. Missing-value analysis.
+4. Duplicate identification.
+5. Data type correction.
+6. Data preprocessing.
+7. Outlier investigation.
+8. Exploratory Data Analysis.
+9. Statistical analysis.
+10. Visualization and business interpretation.
+
+## Key Analysis Areas
+
+- Monthly revenue trends.
+- Country-wise sales.
+- Product-level performance.
+- Customer purchasing behavior.
+- Transaction-value distributions.
+- Quantity and price relationships.
+
+## Expected Deliverables
+
+- Cleaned dataset.
+- Jupyter Notebook.
+- Statistical summaries.
+- Visualization files.
+- Analysis report.
+- Business insights and conclusions.
+
+## Learning Outcomes
+
+Understanding real-world data preparation, EDA, statistical analysis, and business interpretation.
