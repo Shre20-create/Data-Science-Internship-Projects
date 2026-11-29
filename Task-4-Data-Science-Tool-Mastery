@@ -1,0 +1,50 @@
+# Data Science Tool Mastery Project
+
+## Project Overview
+
+This project demonstrates practical knowledge of essential Data Science tools and libraries, including Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, and Scikit-learn.
+
+The UCI Online Retail dataset is used to demonstrate data analysis, SQL queries, visualization, and machine learning.
+
+## Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SQL
+- SQLite
+- Scikit-learn
+- Jupyter Notebook
+- Git and GitHub
+
+## Project Modules
+
+### Data Analysis
+Data cleaning, transformation, grouping, and aggregation.
+
+### Data Visualization
+Charts and graphs for sales and customer analysis.
+
+### SQL
+Structured queries for country-wise revenue and order analysis.
+
+### Machine Learning
+Customer segmentation using RFM features and K-Means clustering.
+
+### Model Evaluation
+Silhouette score and cluster visualization.
+
+## Deliverables
+
+- Python source code.
+- Jupyter Notebook.
+- SQL analysis.
+- Customer segmentation output.
+- Visualization files.
+- Project documentation.
+
+## Learning Outcomes
+
+Developing practical skills in data analysis, SQL, visualization, machine learning, and project documentation.
