@@ -1,0 +1,67 @@
+# Final Data Science Capstone Project
+
+## Project Title
+
+Customer Segmentation and Revenue Analysis Using Machine Learning.
+
+## Problem Statement
+
+Online retail businesses need to understand customer purchasing behavior to improve customer engagement, identify valuable customer groups, and support retention strategies.
+
+This project applies RFM analysis and K-Means clustering to historical retail transactions.
+
+## Dataset
+
+UCI Online Retail Dataset.
+
+## Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+
+## Project Workflow
+
+1. Business problem definition.
+2. Dataset collection.
+3. Data cleaning.
+4. Exploratory Data Analysis.
+5. RFM feature engineering.
+6. Data standardization.
+7. K-Means clustering.
+8. Model evaluation.
+9. Customer segment visualization.
+10. Business recommendations.
+
+## Machine Learning
+
+Algorithm: K-Means Clustering.
+
+Features:
+- Recency
+- Frequency
+- Monetary
+
+Evaluation:
+- Silhouette Score.
+- Cluster distribution.
+- Segment-level statistics.
+
+## Expected Deliverables
+
+- Complete Python implementation.
+- Jupyter Notebook.
+- Cleaned transaction dataset.
+- RFM customer table.
+- Customer clusters.
+- Model evaluation.
+- Visualizations.
+- Final project report.
+
+## Future Scope
+
+Customer lifetime value estimation, purchase prediction, customer churn analysis, and targeted marketing optimization.
