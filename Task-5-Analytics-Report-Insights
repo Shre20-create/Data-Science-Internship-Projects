@@ -1,0 +1,49 @@
+# Analytics Report & Insights Documentation
+
+## Project Overview
+
+This project focuses on transforming retail transaction data into business insights through analytical reporting, KPI calculations, data visualization, and recommendations.
+
+The UCI Online Retail dataset is used to understand historical business performance.
+
+## Business Objectives
+
+- Analyze total revenue.
+- Understand monthly sales trends.
+- Identify high-performing countries.
+- Evaluate product performance.
+- Understand customer purchasing behavior.
+- Identify opportunities for customer retention.
+
+## Tools Used
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
+
+## Key Performance Indicators
+
+- Total Revenue.
+- Total Orders.
+- Total Customers.
+- Average Order Value.
+- Country-wise Revenue.
+- Product-wise Revenue.
+- Customer Segments.
+
+## Analysis Workflow
+
+1. Business problem definition.
+2. Dataset preparation.
+3. Data cleaning.
+4. KPI calculations.
+5. Exploratory analysis.
+6. Visualization.
+7. Business insight generation.
+8. Recommendations.
+
+## Expected Deliverables
+
+Executive summary, analytical tables, visualization files, business recommendations, and final report.
+
+## Business Value
+
+The analysis can support sales monitoring, product performance evaluation, and customer retention planning.
