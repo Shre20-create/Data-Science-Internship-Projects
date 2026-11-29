@@ -1,0 +1,45 @@
+Data-Science-Internship-Projects/
+│
+├── README.md
+│
+├── Task-1-Data-Science-Fundamentals/
+│   ├── README.md
+│   ├── Task_1_Fundamentals.ipynb
+│   ├── analysis.py
+│   └── report.docx
+│
+├── Task-2-Hands-On-Data-Lab/
+│   ├── README.md
+│   ├── Task_2_Data_Lab.ipynb
+│   ├── data_cleaning.py
+│   └── report.docx
+│
+├── Task-3-Real-World-Dataset-Analysis/
+│   ├── README.md
+│   ├── Task_3_EDA.ipynb
+│   ├── analysis.py
+│   └── report.docx
+│
+├── Task-4-Data-Science-Tool-Mastery/
+│   ├── README.md
+│   ├── Task_4_Tool_Mastery.ipynb
+│   ├── sql_analysis.sql
+│   ├── machine_learning.py
+│   └── report.docx
+│
+├── Task-5-Analytics-Report/
+│   ├── README.md
+│   ├── Task_5_Analytics.ipynb
+│   ├── visualizations/
+│   └── report.docx
+│
+├── Task-6-Final-Capstone/
+│   ├── README.md
+│   ├── Task_6_Capstone.ipynb
+│   ├── customer_segmentation.py
+│   ├── model_metrics.txt
+│   └── report.docx
+│
+├── datasets/
+├── outputs/
+└── requirements.txt
