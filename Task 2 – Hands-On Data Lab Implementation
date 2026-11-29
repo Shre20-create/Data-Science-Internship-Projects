@@ -1,0 +1,56 @@
+# Hands-On Data Lab Implementation
+
+## Project Overview
+
+This project demonstrates practical implementation of Python data science libraries through data manipulation, cleaning, statistical analysis, and visualization.
+
+The project uses the UCI Online Retail dataset to perform hands-on exercises in Jupyter Notebook.
+
+## Tools and Technologies
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Project Implementation
+
+### 1. Environment Setup
+Installation and configuration of Python and essential data science libraries.
+
+### 2. Data Import
+Loading the retail dataset and inspecting its structure.
+
+### 3. Data Manipulation
+- Selecting columns.
+- Filtering records.
+- Sorting values.
+- Grouping data.
+- Aggregating revenue.
+- Creating new features.
+
+### 4. Data Cleaning
+- Missing-value identification.
+- Duplicate removal.
+- Data type conversion.
+- Invalid transaction filtering.
+
+### 5. Visualization
+- Histogram.
+- Bar chart.
+- Line chart.
+- Scatter plot.
+- Box plot.
+
+### 6. Analysis
+Calculation of sales, revenue, orders, and customer-level summaries.
+
+## Expected Results
+
+A cleaned dataset, multiple visualizations, statistical summaries, and analytical observations.
+
+## Learning Outcomes
+
+Practical experience with Pandas, NumPy, data preprocessing, and data visualization.
