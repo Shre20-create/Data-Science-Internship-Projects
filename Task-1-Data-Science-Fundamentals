@@ -1,0 +1,48 @@
+# Data Science Fundamentals Assessment
+
+## Project Overview
+
+This project demonstrates the fundamental concepts of Data Science using Python and a real-world retail transaction dataset from the UCI Machine Learning Repository.
+
+The objective is to understand the structure of a dataset, apply Python programming fundamentals, perform data cleaning, calculate statistical measures, and conduct exploratory data analysis.
+
+## Dataset
+
+UCI Online Retail Dataset.
+
+The dataset contains historical retail transaction records, including invoice numbers, stock codes, product descriptions, quantities, invoice dates, unit prices, customer IDs, and countries.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Implementation
+
+1. Dataset loading and exploration.
+2. Identification of columns and data types.
+3. Missing-value and duplicate analysis.
+4. Python lists, dictionaries, loops, functions, and conditional statements.
+5. Data cleaning and preprocessing.
+6. Calculation of mean, median, mode, variance, and standard deviation.
+7. Correlation analysis.
+8. Exploratory Data Analysis.
+9. Data visualization.
+10. Business insight generation.
+
+## Expected Outputs
+
+- Dataset summary.
+- Statistical analysis tables.
+- Correlation matrix.
+- Revenue distribution.
+- Country-wise sales analysis.
+- Business observations.
+
+## Learning Outcomes
+
+This project develops a practical understanding of Python programming, statistical analysis, data preprocessing, and data-driven decision-making.
